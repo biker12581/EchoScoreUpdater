@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.0.2`
+当前最新版本：`v1.0.3`
 
 ## exe 文件在哪里？
 
@@ -28,7 +28,7 @@ D:\EchoScoreUpdater\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- 便携版压缩包名称：`EchoScoreUpdater-v1.0.2-portable.zip`
+- 便携版压缩包名称：`EchoScoreUpdater-v1.0.3-portable.zip`
 
 ## 使用
 
@@ -40,9 +40,10 @@ D:\EchoScoreUpdater\
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
 
-## v1.0.2 修复
+## v1.0.3 修复
 
-- 只有“鸣潮”游戏窗口在前台时才做监控 OCR；切换到本软件或其他窗口自动暂停，避免把软件自己的输入框/表格误识别成声骸词条（修复多出一条 8 档大攻击的问题）。
+- 只有“鸣潮 / Wuthering Waves”游戏窗口在前台时才做监控 OCR；切换到本软件、聊天窗口或其他程序时自动暂停。
+- 即使游戏在前台，只要 EchoScoreUpdater 主窗口仍显示在游戏上面、遮挡监控区域，OCR 也会暂停；最小化/隐藏到托盘后继续。**彻底避免把软件自己的输入框、手动词条表当成声骸词条（修复多出一条 8 档大攻击）。**
 - 单声骸理论最高分封顶 **50**。
 - 点击窗口右上角 **X** 或最小化按钮都会隐藏到系统托盘，监控和悬浮分数继续运行；真正退出请右键托盘图标 → **退出 EchoScoreUpdater**。
 
@@ -77,6 +78,6 @@ D:\EchoScoreUpdater\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.0.2-portable.zip
-SHA-256: 7FB6DFE0940E39F1898782321D25425B4032439E88C6B5408C2DA5BE6D233F9D
+EchoScoreUpdater-v1.0.3-portable.zip
+SHA-256: AC126E84829D2F5F36171EBFC965A114F443EB146AB23A30E2A07CADE142F95A
 ```
