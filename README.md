@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.0.6`
+当前最新版本：`v1.0.7`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.6-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.7-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,13 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.0.7 修复
+
+- **修复未装备/低等级声骸切换后仍停留旧分数**：OCR 会把声骸技能、合鸣效果说明中的数字误当成副词条（如“攻击提升40%，持续15秒”变成 `攻击% 15`，或“治疗效果提升10%”变成 `治疗效果加成 10`），触发数值校验后整帧被丢弃，浮层便停留在上一只声骸。现在只接受真正的短属性标签作为词条，并在“声骸技能/合鸣效果”标题处截断说明文字。
+- **等级识别容错**：兼容 `+7` 后面紧跟图标产生的 OCR 噪声（如 `+7@`），不再把等级显示成“未知”。
+- **不再显示过期分数**：连续两帧识别异常时自动隐藏浮层，避免把上一只声骸的分数误当成当前声骸。
+- 保留 v1.0.6 的 OCR 引擎单实例/串行识别修复，以及 v1.0.5 的回声列表头像识别、未满 25 级识别和主窗口遮罩监控。
 
 ## v1.0.6 新增/修复
 
@@ -92,6 +99,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.0.6-portable.zip
-SHA-256: 7C4CAB7E44D4E29EB44717362E68FD3CE55266B34E3C71C81C4E7AF8469A99F8
+EchoScoreUpdater-v1.0.7-portable.zip
+SHA-256: 3AA59AC1EE1648ECFDEC69717257D8AA24510F2EB55D5D2CF9F5D3CF1ED1FF1C
 ```
