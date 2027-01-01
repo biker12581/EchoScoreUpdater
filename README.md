@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- 便携版压缩包名称：`声骸评分脚本.zip`
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.5-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -86,6 +86,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-声骸评分脚本.zip
+EchoScoreUpdater-v1.0.5-portable.zip
 SHA-256: 3E76018230AEF056E452E249B17B933C5A65BBB5DCC77F09DDCFE93361CEC7A1
 ```
