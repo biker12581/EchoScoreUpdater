@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.0.5`
+当前最新版本：`v1.0.6`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.5-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.6-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,12 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.0.6 新增/修复
+
+- **修复使用中闪退**：屏幕监控正在 OCR 时手动截图识别、或快速关闭再开启监控，旧版可能创建第二个 onnxruntime/DirectML 会话并崩溃退出（表现为悬浮分数突然消失）。现在全程序只保留一个 OCR 引擎，识别串行执行，停止监控会等待上一轮识别结束。
+- **监控日志**：识别结果与“数值异常，已跳过本帧”的警告会写入 `logs/app.log`，异常时可据此定位。
+- **手动切换角色立即生效**：在下拉框手动改角色/模板后马上重算并更新悬浮分数。
 
 ## v1.0.5 新增/修复
 
@@ -86,6 +92,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.0.5-portable.zip
-SHA-256: 3E76018230AEF056E452E249B17B933C5A65BBB5DCC77F09DDCFE93361CEC7A1
+EchoScoreUpdater-v1.0.6-portable.zip
+SHA-256: 7C4CAB7E44D4E29EB44717362E68FD3CE55266B34E3C71C81C4E7AF8469A99F8
 ```
