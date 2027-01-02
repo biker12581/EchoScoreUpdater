@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.2.1`
+当前最新版本：`v1.3.0`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.2.1-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.3.0-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,18 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.3.0 新增：角色档案（手动补全）
+
+- 新增“角色档案（手动补全 · 供后续综合评分）”区域，跟随上方“扫描角色”按角色保存：
+  - 角色等级（1～90）、突破（0～6）、共鸣链（0～6）
+  - 武器：官方 128 把武器下拉选择，武器等级、精炼（1～5）、突破
+  - 五个技能等级：常态攻击、共鸣技能、共鸣回路、共鸣解放、变奏技能
+  - 五只声骸：对应五件套槽位的声骸名称、套装（39 个合鸣套装）、等级
+- 武器/声骸选择会自动筛选可选套装；保存到本地 `config.json`，重启可恢复。
+- 自动预填：新建档案时，声骸等级/名称会从已记录的五件套带入（等级未知时按 +25 预填并提示核对）。
+- 本版本只完成“完整角色档案的数据采集与保存”，**尚未据此计算综合评分**；目标仍是接入小维同源综合评分模块。
+- 数据来源：官方武器 `resource/map/detail_json/weapon/<id>.json`、声骸 `resource/map/detail_json/echo/<id>.json`、套装 `resource/map/sonata_id.json`。
 
 ## v1.2.1 新增/修复
 
@@ -125,6 +137,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.2.1-portable.zip
-SHA-256: 7320B5B1746A970EC422FE61CB221141338AD7EB799C36F84299777EDFB324B4
+EchoScoreUpdater-v1.3.0-portable.zip
+SHA-256: 56A6726B5EBF25DB8771B2FFFD95CB95F7B6A8AFF7B49BF6705604B2211809F3
 ```
