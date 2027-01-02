@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.3.1`
+当前最新版本：`v1.3.2`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.3.1-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.3.2-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,16 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.3.2 优化：下拉选择器图标
+
+- 主界面“角色/权重”下拉、总属性扫描“扫描角色”下拉：显示角色官方头像。
+- 角色档案：
+  - 武器下拉：每把武器显示武器图标；
+  - 声骸下拉：每只声骸显示声骸图标；
+  - 套装下拉：显示合鸣套装徽章。
+- 图标统一从官方资源下载并缩放为 64px，打包在 `data/official_score_weights/ui_icons/`；不影响 OCR、识别和评分逻辑。
+- 图标来源：`resource/avatar`、`resource/weapon`、`resource/phantom`，以及 XutheringWavesUID `utils/texture2d/attribute_effect`。
 
 ## v1.3.1 优化
 
@@ -147,6 +157,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.3.1-portable.zip
-SHA-256: FE453AA3CDC3DF43C957B5C643194EDA6B94293F00669411B868B8E908FF590F
+EchoScoreUpdater-v1.3.2-portable.zip
+SHA-256: 4AD1429F723A9784398F71DDA1517E863F3A2835047E3018116450CA53E63516
 ```
