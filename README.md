@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.3.0`
+当前最新版本：`v1.3.1`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.3.0-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.3.1-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,16 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.3.1 优化
+
+- **武器按角色类型自动筛选**：选择/扫描前角色后，角色档案的武器下拉只显示该角色可用的武器类型：
+  - 心、安娜 → 音感仪
+  - 散华等迅刀角色 → 迅刀
+  - 其他武器类型同理
+- 下拉占位文字会显示“请选择音感仪”等类型提示；切换扫描角色或重新加载档案时自动刷新。
+- 旧档案若保存了不匹配当前角色类型的武器，会取消选择并在状态栏提示重新选择。
+- 角色武器类型数据来自 XutheringWavesUID 官方 `map/1.json`，已合并在 `weapons.json`。
 
 ## v1.3.0 新增：角色档案（手动补全）
 
@@ -137,6 +147,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.3.0-portable.zip
-SHA-256: 56A6726B5EBF25DB8771B2FFFD95CB95F7B6A8AFF7B49BF6705604B2211809F3
+EchoScoreUpdater-v1.3.1-portable.zip
+SHA-256: FE453AA3CDC3DF43C957B5C643194EDA6B94293F00669411B868B8E908FF590F
 ```
