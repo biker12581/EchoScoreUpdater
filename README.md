@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.0.7`
+当前最新版本：`v1.1.0`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.0.7-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.1.0-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,14 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.1.0 新增：五声骸总分
+
+- 评分结果页新增 **“记录当前声骸”** 按钮：把当前识别/评分的声骸记入当前角色的五件套，最多 5 只；只有点击记录才会累计，不会因来回翻看而把未装备声骸误加进去。
+- 记录按角色保存到本地配置，重启后仍在；每次显示和权重更新/回滚后，都会用当前官方 `calc.json` 重新计算。
+- 单件封顶 50，五只相加封顶 250；图三五件参考声骸实测得到 `36.68 + 26.37 + 29.31 + 29.62 + 27.18 = 149.16`，与小维 `phantom_total` 口径一致。
+- 主窗口评分结果顶部和置顶悬浮层都会显示五件套总分与已记录数量。满 5 件后再记录会先询问是否替换最早记录；支持“移除选中”和“清空本角色”。
+- 单件总分舍入改为与小维/ScoreEcho 一致：每行全精度计算，整只声骸全精度相加后再截断两位；因此部分单件分可能比旧版高 `0.01～0.02`。
 
 ## v1.0.7 修复
 
@@ -99,6 +107,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.0.7-portable.zip
-SHA-256: 3AA59AC1EE1648ECFDEC69717257D8AA24510F2EB55D5D2CF9F5D3CF1ED1FF1C
+EchoScoreUpdater-v1.1.0-portable.zip
+SHA-256: 7C92888988AF3B0124BADECAC58B3BF60CA6805350AE735670D1E57CBC896EE4
 ```
