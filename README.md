@@ -6,7 +6,7 @@
 
 [点击下载最新版](https://github.com/biker12581/EchoScoreUpdater/releases/latest)
 
-当前最新版本：`v1.2.0`
+当前最新版本：`v1.2.1`
 
 ## exe 文件在哪里？
 
@@ -27,7 +27,7 @@ D:\声骸评分脚本\
   EchoScoreApp\dist\EchoScoreUpdater.exe
   ```
 - GitHub 网页上的 **Code** 文件列表里看不到 `dist` 文件夹是正常的：`exe` 和便携 zip 只放在 **Releases** 附件里，不放在源码树里。
-- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.2.0-portable.zip`（只含 exe、data、使用说明，不含源码/README）
+- GitHub 轻量版附件名称：`EchoScoreUpdater-v1.2.1-portable.zip`（只含 exe、data、使用说明，不含源码/README）
 
 ## 使用
 
@@ -38,6 +38,15 @@ D:\声骸评分脚本\
    - 勾选 **屏幕监控评分（仅外部截屏）**；
    - 以后启动会自动记住。
 4. 停在声骸详情/强化页，右上角会自动显示评级、分数和角色模板。
+
+## v1.2.1 新增/修复
+
+- **独立的扫描角色选择**：扫描区域新增“扫描角色”下拉框，不再使用上方“角色/权重”的选择；你说切到安娜仍记到心，就是因为旧版没有独立扫描角色入口。
+- **自动识别角色**：新增“自动识别角色”开关。根据更多属性的基础生命/基础防御（角色固有数值）和元素伤害加成，结合官方角色基础属性索引判断。
+  - 安娜：基础生命/防御 + 热熔伤害加成可唯一识别。
+  - 心：基础模板与奥古斯塔/锁暝相同，仅靠面板数据无法唯一区分，软件会显示候选并要求手动确认，不会猜测。
+  - 手动改动“扫描角色”会自动切换到手动模式并关闭自动识别；自动识别与当前选择冲突时会阻止保存。
+- **数据来源**：自动识别索引来自 XutheringWavesUID 官方角色详情（基础生命/防御）和 `map/1.json`（角色元素）。
 
 ## v1.2.0 新增：更多属性滚动 OCR
 
@@ -116,6 +125,6 @@ D:\声骸评分脚本\
 ## 文件校验
 
 ```text
-EchoScoreUpdater-v1.2.0-portable.zip
-SHA-256: 5257A11DF972CB26868AA1684DD8427991CC3B5FCA075DB66D60E3C9CBA9BCBF
+EchoScoreUpdater-v1.2.1-portable.zip
+SHA-256: 7320B5B1746A970EC422FE61CB221141338AD7EB799C36F84299777EDFB324B4
 ```
